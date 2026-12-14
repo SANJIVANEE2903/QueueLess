@@ -402,7 +402,7 @@ def get_queue_qr_png(
     qr.make(fit=True)
     img = qr.make_image(fill_color="#163B2B", back_color="#FDFBF7")
     buffer = BytesIO()
-    img.save(buffer, format="PNG")
+    img.save(buffer, kind="PNG")
     return Response(
         content=buffer.getvalue(),
         media_type="image/png",
